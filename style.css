@@ -138,11 +138,20 @@ p {
 }
 
 .brand .logo {
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--color-primary);
-    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-image {
+    height: 76px;
+    width: auto;
+    object-fit: contain;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
 }
 
 .main-nav .nav-list {
@@ -225,6 +234,10 @@ p {
 }
 
 @media (max-width: 992px) {
+    .logo-image {
+        height: 52px;
+    }
+
     .mobile-menu-toggle {
         display: block;
     }
@@ -712,19 +725,19 @@ p {
    WHY INNOVENTORY SECTION STYLING
    ========================================== */
 .why-section {
-    padding: 140px 0;
+    padding: 140px 0 200px;
     background-color: var(--color-bg);
 }
 
 .why-layout {
     display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    gap: 80px;
+    grid-template-columns: 1.2fr 2.5fr;
+    gap: 40px;
     align-items: center;
 }
 
 .why-content {
-    max-width: 500px;
+    max-width: 540px;
 }
 
 .why-eyebrow {
@@ -734,14 +747,14 @@ p {
     letter-spacing: 1.5px;
     text-transform: uppercase;
     color: var(--color-accent);
-    margin-bottom: 24px;
+    margin-bottom: 16px;
 }
 
 .why-title {
-    font-size: 3rem;
+    font-size: 2.5rem;
     color: var(--color-primary);
-    margin-bottom: 32px;
-    line-height: 1.15;
+    margin-bottom: 24px;
+    line-height: 1.2;
     letter-spacing: -0.5px;
 }
 
@@ -753,29 +766,35 @@ p {
     margin: 0;
 }
 
-.why-grid-2x2 {
+.why-grid-4x2 {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px 32px;
+    width: 100%;
 }
 
 .why-card {
     background-color: #FFFFFF;
     border: 1px solid var(--color-border);
-    padding: 40px 32px;
+    border-top: 2px solid var(--color-border);
+    padding: 24px 16px;
     border-radius: 4px;
     transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
 .why-card:hover {
     transform: translateY(-2px);
     box-shadow: 0 12px 32px rgba(11, 27, 61, 0.06);
     border-color: rgba(197, 160, 89, 0.4);
+    border-top-color: var(--color-accent);
 }
 
 .why-icon {
     color: var(--color-primary);
-    margin-bottom: 24px;
+    margin-bottom: 12px;
     opacity: 0.8;
     transition: all 300ms ease;
 }
@@ -786,9 +805,11 @@ p {
 }
 
 .why-card-title {
-    font-size: 1.15rem;
+    font-size: 0.9rem;
     color: var(--color-primary);
-    margin-bottom: 12px;
+    margin-bottom: 0;
+    line-height: 1.4;
+    font-weight: 600;
 }
 
 .why-card-desc {
@@ -809,6 +830,11 @@ p {
         text-align: center;
         margin: 0 auto;
     }
+
+    .why-grid-4x2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
 }
 
 @media (max-width: 768px) {
@@ -820,12 +846,19 @@ p {
         font-size: 2.25rem;
     }
 
-    .why-grid-2x2 {
+    .why-grid-4x2 {
         grid-template-columns: 1fr;
     }
 
     .why-card {
-        padding: 32px 24px;
+        padding: 20px 24px;
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+    }
+    
+    .why-icon {
+        margin-bottom: 0;
     }
 }
 
