@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Innoventory Solutions | Premium Consulting</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <!-- ========================================== -->
@@ -14,7 +14,7 @@
         <div class="container navbar-container">
             <div class="brand">
                 <a href="#home" class="logo">
-                    <img src="logo-removebg-preview.png" alt="Innoventory Solutions Logo" class="logo-image">
+                    <img src="assets/images/innoventory-logo.png" alt="Innoventory Solutions Logo" class="logo-image">
                 </a>
             </div>
             <button class="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -48,30 +48,50 @@
                 <div class="hero-content">
                     <span class="hero-badge">Empowering Next-Gen Breakthroughs</span>
                     <h1 class="hero-title">Validate, Protect, and Scale Your Technical Innovations.</h1>
-                    <p class="hero-lead">End-to-end advisory services combining deep research validation, innovation strategy, and impenetrable patent protection.</p>
+                    <p class="hero-lead">From idea validation and research support to patent protection and commercialization, we help innovators transform technical breakthroughs into defensible business assets.</p>
                     
                     <div class="hero-actions">
                         <a href="#services" class="btn btn-primary">Explore Our Services</a>
                         <a href="#contact" class="btn btn-secondary">Schedule a Strategy Call</a>
                     </div>
+                    
+                    <div class="hero-trust-row">
+                        <div class="hero-trust-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            <span><strong class="hero-trust-metric counter" data-target="150" data-suffix="+">0+</strong> USPTO Patent Engagements</span>
+                        </div>
+                        <div class="hero-trust-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            <span><strong class="hero-trust-metric counter" data-target="40" data-suffix="+">0+</strong> India PTO Patent Engagements</span>
+                        </div>
+                        <div class="hero-trust-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            <span><strong class="hero-trust-metric">Recognized</strong> Startup by Govt. of India</span>
+                        </div>
+                        <div class="hero-trust-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            <span><strong class="hero-trust-metric">Global</strong> University & Industry Partnerships</span>
+                        </div>
+                    </div>
                 </div>
-            </div>
-            
-            <!-- Trust Strip (Integrated into Hero) -->
-            <div class="trust-strip">
-                <div class="container trust-strip-container">
-                    <div class="trust-metric">
-                        <span class="trust-value">250+</span>
-                        <span class="trust-label">Patents Filed</span>
-                    </div>
-                    <div class="trust-metric">
-                        <span class="trust-value">120+</span>
-                        <span class="trust-label">R&D Projects</span>
-                    </div>
-                    <div class="trust-metric">
-                        <span class="trust-value">45+</span>
-                        <span class="trust-label">Universities Supported</span>
-                    </div>
+                
+                <!-- Subtle right-side visual anchor (Abstract Blueprint) -->
+                <div class="hero-visual-anchor" aria-hidden="true">
+                    <svg viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="200" cy="200" r="150" stroke-dasharray="4 8" />
+                        <circle cx="200" cy="200" r="100" />
+                        <path d="M200 50 L200 350 M50 200 L350 200" />
+                        <circle cx="200" cy="50" r="4" fill="currentColor" />
+                        <circle cx="200" cy="350" r="4" fill="currentColor" />
+                        <circle cx="50" cy="200" r="4" fill="currentColor" />
+                        <circle cx="350" cy="200" r="4" fill="currentColor" />
+                        <path d="M100 100 L300 300 M100 300 L300 100" />
+                        <!-- Extra abstract nodes for technical feel -->
+                        <circle cx="100" cy="100" r="6" />
+                        <circle cx="300" cy="300" r="6" />
+                        <circle cx="100" cy="300" r="6" />
+                        <circle cx="300" cy="100" r="6" />
+                    </svg>
                 </div>
             </div>
         </section>
@@ -81,26 +101,59 @@
         <!-- ========================================== -->
         <section id="about" class="about-section">
             <div class="container about-container">
-                <div class="about-media">
-                    <!-- Placeholder for high-quality consulting image -->
-                    <img src="C:\Users\arora\Downloads\img-team.jpg" alt="Innoventory Solutions Consulting Team" class="about-image">
-                </div>
-                <div class="about-content">
+                <div class="about-narrative reveal-on-scroll fade-in-up">
                     <span class="section-subtitle">Who We Are</span>
-                    <h2 class="section-title">Pioneering the Future of Intellectual Asset Management</h2>
+                    <h2 class="section-title">Where Innovation, Research, and Intellectual Property Converge</h2>
                     <p class="about-description">At Innoventory Solutions, we operate at the intersection of scientific research, engineering excellence, and elite intellectual property strategy. We understand that a brilliant idea is only as valuable as the strategic moat built around it.</p>
                     <p class="about-description">Our seasoned practitioners work hand-in-hand with leading visionaries to de-risk investments, secure global IP portfolios, and rapidly accelerate time-to-market.</p>
                     
-                    <hr class="about-divider">
-                    
-                    <div class="about-pillars">
-                        <div class="pillar">
-                            <h3 class="pillar-title">Our Mission</h3>
-                            <p class="pillar-text">To democratize access to elite intellectual property protection and research advisory services.</p>
-                        </div>
-                        <div class="pillar">
-                            <h3 class="pillar-title">Our Vision</h3>
-                            <p class="pillar-text">To be the trusted strategic partner for innovators, shaping the technology landscapes of tomorrow.</p>
+                    <div class="about-philosophy reveal-on-scroll fade-in-up delay-100">
+                        <span class="philosophy-label">Our Philosophy</span>
+                        <blockquote class="philosophy-quote">"We build capability, not dependence."</blockquote>
+                        <p class="philosophy-supporting">Partnering with innovators, researchers, startups, and institutions to create sustainable innovation systems and long-term intellectual property value.</p>
+                    </div>
+
+                    <ul class="expertise-list reveal-on-scroll fade-in-up delay-200">
+                        <li class="expertise-item"><span class="expertise-number">01</span> Patent Strategy</li>
+                        <li class="expertise-item"><span class="expertise-number">02</span> Research Advisory</li>
+                        <li class="expertise-item"><span class="expertise-number">03</span> Innovation Validation</li>
+                        <li class="expertise-item"><span class="expertise-number">04</span> Commercialization</li>
+                    </ul>
+                </div>
+                
+                <div class="about-insights reveal-on-scroll fade-in-up delay-300">
+                    <div class="insight-item">
+                        <h3 class="insight-title">Our Mission</h3>
+                        <p class="insight-text">To democratize access to elite intellectual property protection and research advisory services.</p>
+                    </div>
+                    <div class="insight-divider"></div>
+                    <div class="insight-item">
+                        <h3 class="insight-title">Our Vision</h3>
+                        <p class="insight-text">To be the trusted strategic partner for innovators, shaping the technology landscapes of tomorrow.</p>
+                    </div>
+                    <div class="insight-divider"></div>
+                    <div class="insight-item">
+                        <h3 class="insight-title">Our Approach</h3>
+                        <p class="insight-text">We integrate research, intellectual property strategy, and commercialization planning into a unified framework that accelerates innovation from concept to market.</p>
+                    </div>
+
+                    <div class="differentiator-block reveal-on-scroll fade-in-up delay-400">
+                        <span class="differentiator-label">What Makes Us Different</span>
+                        <div class="differentiator-list">
+                            <div class="differentiator-item">
+                                <h4 class="differentiator-title">Research-Led Strategy</h4>
+                                <p class="differentiator-text">Every engagement begins with technical validation, market understanding, and opportunity assessment.</p>
+                            </div>
+                            <div class="differentiator-divider"></div>
+                            <div class="differentiator-item">
+                                <h4 class="differentiator-title">Technical + Legal Expertise</h4>
+                                <p class="differentiator-text">Innovation consulting, engineering understanding, and intellectual property strategy under one roof.</p>
+                            </div>
+                            <div class="differentiator-divider"></div>
+                            <div class="differentiator-item">
+                                <h4 class="differentiator-title">Commercialization Focus</h4>
+                                <p class="differentiator-text">We help transform protected ideas into valuable business assets and long-term competitive advantage.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -117,59 +170,37 @@
                     <h2 class="section-title">Strategic Solutions for Modern Innovation Ecosystems</h2>
                 </div>
                 
-                <div class="services-grid">
-                    <!-- Service 1 -->
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2v1"/><path d="M15.09 4.09l.71-.71"/><path d="M19.91 4.09l-.71-.71"/><path d="M22 12h-1"/><path d="M2 12h1"/><path d="M12 7a4.5 4.5 0 0 0-4.5 4.5c0 1.5 1 2.5 1.5 3.5h6c.5-1 1.5-2 1.5-3.5A4.5 4.5 0 0 0 12 7z"/></svg>
-                        </div>
-                        <h3 class="service-title">Innovation Consulting</h3>
-                        <p class="service-summary">Formulate competitive intelligence and identify blue-ocean opportunities through disruptive business models.</p>
-                        <a href="#contact" class="service-cta">Learn More &rarr;</a>
-                    </article>
-                    
-                    <!-- Service 2 -->
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18"/><path d="M3 7h18"/><path d="M6 7l-3 7a3 3 0 0 0 6 0l-3-7"/><path d="M18 7l-3 7a3 3 0 0 0 6 0l-3-7"/><path d="M8 21h8"/></svg>
-                        </div>
-                        <h3 class="service-title">Patent Consulting</h3>
-                        <p class="service-summary">Protect unique discoveries with expert patent searches, precise drafting, and robust filing strategies.</p>
-                        <a href="#contact" class="service-cta">Learn More &rarr;</a>
-                    </article>
-                    
-                    <!-- Service 3 -->
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg>
-                        </div>
-                        <h3 class="service-title">Research Consulting</h3>
-                        <p class="service-summary">Accelerate scientific breakthroughs with customized literature analysis and experimental design reviews.</p>
-                        <a href="#contact" class="service-cta">Learn More &rarr;</a>
-                    </article>
-                    
-                    <!-- Service 4 -->
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-                        </div>
-                        <h3 class="service-title">Technical Consulting</h3>
-                        <p class="service-summary">Bridge the gap between theoretical concept and functional prototype by solving complex engineering hurdles.</p>
-                        <a href="#contact" class="service-cta">Learn More &rarr;</a>
-                    </article>
-                    
-                    <!-- Service 5 -->
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-                        </div>
-                        <h3 class="service-title">Industrial Training</h3>
-                        <p class="service-summary">Upskill your team on modern IP practices, research standards, and technology transfer workflows.</p>
-                        <a href="#contact" class="service-cta">Learn More &rarr;</a>
-                    </article>
-                </div>
+                <!-- Service cards rendered dynamically from assets/data/services.json -->
+                <div class="services-grid" id="servicesGrid"></div>
             </div>
         </section>
+
+        <!-- Service Detail Modal -->
+        <div id="serviceModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+            <div class="modal-content service-modal-content">
+                <button class="modal-close" aria-label="Close service modal">&times;</button>
+                <div class="modal-body service-modal-body">
+                    <div class="service-modal-header">
+                        <div class="service-modal-icon" id="serviceModalIcon" aria-hidden="true"></div>
+                        <div>
+                            <div class="service-modal-eyebrow">Our Services</div>
+                            <h2 class="service-modal-title" id="serviceModalTitle"></h2>
+                        </div>
+                    </div>
+                    <p class="service-modal-description" id="serviceModalDescription"></p>
+                    <div class="service-modal-ideal-for" id="serviceModalIdealFor" aria-label="Ideal for"></div>
+                    <div class="service-modal-list-section">
+                        <h3 class="service-modal-list-heading">How We Help</h3>
+                        <ul class="service-modal-list" id="serviceModalList"></ul>
+                    </div>
+                    <div class="service-modal-footer">
+                        <p class="service-modal-cta-lead">Speak with our specialists to determine the right engagement approach.</p>
+                        <a href="#contact" class="btn btn-primary service-modal-cta" id="serviceModalCta">Schedule a Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
         <!-- ========================================== -->
         <!-- SECTION 5: WHY INNOVENTORY                 -->
@@ -181,16 +212,17 @@
                     <div class="why-content">
                         <span class="why-eyebrow">WHY CHOOSE INNOVENTORY</span>
                         <h2 class="why-title">Why Organizations Choose<br>Innoventory Solutions</h2>
-                        <p class="why-description">Organizations choose Innoventory Solutions for its unique combination of technical expertise, intellectual property strategy, industry partnerships, and research-driven innovation support.</p>
+                        <p class="why-description">Innoventory brings patent expertise, research consulting, technical advisory, and industry partnerships under one roof—helping innovators move from idea to commercialization with speed, clarity, and confidence.</p>
                     </div>
 
-                    <div class="why-grid-4x2">
+                    <div class="why-grid-3x2">
                         <!-- Card 1 -->
                         <article class="why-card">
                             <div class="why-icon" aria-hidden="true">
                                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 21h8M12 17v4M7 4h10M5 4h14v5a7 7 0 0 1-14 0V4z"/></svg>
                             </div>
-                            <h3 class="why-card-title">Recognized Startup by Govt. of India (2021)</h3>
+                            <h3 class="why-card-title flagship-title">Recognized Startup by Govt. of India (2021)</h3>
+                            <p class="why-card-desc">Formally recognized for ecosystem innovation contributions.</p>
                         </article>
                         
                         <!-- Card 2 -->
@@ -198,55 +230,45 @@
                             <div class="why-icon" aria-hidden="true">
                                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                             </div>
-                            <h3 class="why-card-title">150+ USPTO Patent Experience</h3>
+                            <h3 class="why-card-title flagship-title">Global Patent Expertise</h3>
+                            <span class="why-card-metrics">150+ USPTO Engagements &bull; 40+ India PTO Engagements</span>
+                            <p class="why-card-desc">Extensive international filing and prosecution experience across major patent jurisdictions.</p>
                         </article>
                         
                         <!-- Card 3 -->
                         <article class="why-card">
                             <div class="why-icon" aria-hidden="true">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                             </div>
-                            <h3 class="why-card-title">40+ India PTO Patent Experience</h3>
+                            <h3 class="why-card-title">Technical & Legal Experts Under One Roof</h3>
+                            <p class="why-card-desc">An integrated advisory team bridging the gap between deep engineering understanding and IP strategy.</p>
                         </article>
 
                         <!-- Card 4 -->
                         <article class="why-card">
                             <div class="why-icon" aria-hidden="true">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
                             </div>
-                            <h3 class="why-card-title">Patent Filing & Examination in 10 Months</h3>
+                            <h3 class="why-card-title">University, Startup & MNC Tie-Ups</h3>
+                            <p class="why-card-desc">Exclusive access to research hubs, funding channels, and commercialization partnerships.</p>
                         </article>
 
                         <!-- Card 5 -->
                         <article class="why-card">
                             <div class="why-icon" aria-hidden="true">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
                             </div>
-                            <h3 class="why-card-title">Technical & Legal Experts Under One Roof</h3>
+                            <h3 class="why-card-title">End-to-End Innovation Lifecycle Support</h3>
+                            <p class="why-card-desc">From idea validation and patent strategy to commercialization and market execution.</p>
                         </article>
 
                         <!-- Card 6 -->
                         <article class="why-card">
                             <div class="why-icon" aria-hidden="true">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
-                            </div>
-                            <h3 class="why-card-title">University, Startup & MNC Tie-Ups</h3>
-                        </article>
-
-                        <!-- Card 7 -->
-                        <article class="why-card">
-                            <div class="why-icon" aria-hidden="true">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
-                            </div>
-                            <h3 class="why-card-title">Innovative Solutions & Strategy</h3>
-                        </article>
-
-                        <!-- Card 8 -->
-                        <article class="why-card">
-                            <div class="why-icon" aria-hidden="true">
                                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
                             </div>
-                            <h3 class="why-card-title">Growth Strategy at Competitive Pricing</h3>
+                            <h3 class="why-card-title">Commercialization & Growth Strategy</h3>
+                            <p class="why-card-desc">Transforming protected ideas into valuable business assets through competitive, defensible market strategies.</p>
                         </article>
                     </div>
                 </div>
@@ -268,20 +290,20 @@
                 
                 <div class="impact-stats-grid">
                     <div class="stat-item">
-                        <span class="stat-number">250+</span>
+                        <span class="stat-number counter" data-target="250" data-suffix="+">0+</span>
                         <span class="stat-label">Patents</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number">120+</span>
+                        <span class="stat-number counter" data-target="120" data-suffix="+">0+</span>
                         <span class="stat-label">Projects</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number">45+</span>
+                        <span class="stat-number counter" data-target="45" data-suffix="+">0+</span>
                         <span class="stat-label">Universities</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number">$15M+</span>
-                        <span class="stat-label">Client Moat</span>
+                        <span class="stat-number stat-text">Recognized Startup</span>
+                        <span class="stat-label">Govt. of India (2021)</span>
                     </div>
                 </div>
             </div>
@@ -296,66 +318,228 @@
                     <h2 class="section-title">Client Success Stories</h2>
                 </div>
                 
-                <div class="testimonials-grid">
-                    <!-- Testimonial 1 -->
-                    <article class="testimonial-card">
-                        <blockquote class="testimonial-quote">
-                            "Innoventory Solutions revolutionized our approach to filing patents. Their tech-focused consultants quickly grasped our neural network architecture, ensuring we secured maximum protective breadth."
-                        </blockquote>
-                        <hr class="testimonial-divider">
-                        <div class="testimonial-author">
-                            <cite class="author-name">Dr. Elena Rostova</cite>
-                            <span class="author-title">Co-Founder, Synthetix AI Ltd</span>
+                <div class="carousel-nav" id="carouselNav">
+                    <div class="carousel-controls" aria-hidden="true">
+                        <button class="carousel-prev" aria-label="Previous Testimonial">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <button class="carousel-next" aria-label="Next Testimonial">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+                        </button>
+                    </div>
+                    <div class="carousel-indicator-track" id="carouselIndicatorTrack" aria-hidden="true">
+                        <div class="carousel-indicator-pill" id="carouselIndicatorPill"></div>
+                    </div>
+                </div>
+
+                <div class="carousel-container" id="testimonialsCarousel">
+                    <div class="carousel-viewport">
+                        <div class="testimonials-grid carousel-track" id="testimonialsTrack">
+                            <!-- Testimonial cards will be rendered dynamically via script.js -->
                         </div>
-                    </article>
-                    
-                    <!-- Testimonial 2 -->
-                    <article class="testimonial-card">
-                        <blockquote class="testimonial-quote">
-                            "The Industrial Training workshop conducted by Innoventory Solutions for our faculty was exceptional. They took the complex legalities of Tech Transfer and laid down a simple, action-oriented template."
-                        </blockquote>
-                        <hr class="testimonial-divider">
-                        <div class="testimonial-author">
-                            <cite class="author-name">Prof. Rajesh K. Nair</cite>
-                            <span class="author-title">Director of R&D, Apex Technical University</span>
+                    </div>
+                </div>
+
+                <div class="testimonials-footer" style="text-align: center; margin-top: 48px;">
+                    <button class="btn btn-outline" id="viewAllTestimonialsBtn">View All Testimonials</button>
+                </div>
+
+                <!-- Single Testimonial Modal -->
+                <div id="singleTestimonialModal" class="modal-overlay" aria-hidden="true">
+                    <div class="modal-content single-modal-content">
+                        <button class="modal-close" aria-label="Close modal">&times;</button>
+                        <div class="modal-body">
+                            <div class="testimonial-icon" aria-hidden="true">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.8; margin-bottom: 24px;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1.5.5 1.5 1.5L5 21h-2z" fill="var(--color-accent)" opacity="0.2"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.5c0 2.25-.5 4-1.5 4H15v4z" fill="var(--color-accent)" opacity="0.2"/></svg>
+                            </div>
+                            <blockquote class="testimonial-quote" id="singleModalQuote" style="margin-bottom: 32px;"></blockquote>
+                            <hr class="testimonial-divider">
+                            <div class="testimonial-author">
+                                <cite class="author-name" id="singleModalAuthor"></cite>
+                                <span class="author-title" id="singleModalTitle"></span>
+                            </div>
                         </div>
-                    </article>
-                    
-                    <!-- Testimonial 3 -->
-                    <article class="testimonial-card">
-                        <blockquote class="testimonial-quote">
-                            "Having their scientific team review our materials science feasibility study before we committed to early manufacturing saved us hundreds of thousands. They helped us de-risk both legal freedom-to-operate and physical production."
-                        </blockquote>
-                        <hr class="testimonial-divider">
-                        <div class="testimonial-author">
-                            <cite class="author-name">Marcus Vance</cite>
-                            <span class="author-title">VP of Product, Heliux Energy Systems</span>
+                    </div>
+                </div>
+
+                <!-- All Testimonials Accordion Modal -->
+                <div id="allTestimonialsModal" class="modal-overlay" aria-hidden="true">
+                    <div class="modal-content all-modal-content">
+                        <button class="modal-close" aria-label="Close modal">&times;</button>
+                        <div class="modal-body">
+                            <h3 style="margin-top: 0; margin-bottom: 32px; color: var(--color-primary); font-size: 2rem; font-family: var(--font-heading);">All Client Stories</h3>
+                            <div class="accordion-container" id="testimonialsAccordion">
+                                <!-- Accordion items injected via JS for cleaner HTML -->
+                            </div>
                         </div>
-                    </article>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- ========================================== -->
-        <!-- SECTION 8: CONTACT US                      -->
+        <!-- SECTION 8: TRUSTED BY                      -->
+        <!-- ========================================== -->
+        <section id="trusted-by" class="trusted-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">TRUSTED BY</span>
+                    <h2 class="section-title">Organizations We Work With</h2>
+                    <p class="section-desc">Supporting universities, startups, research institutions, and technology-driven businesses across innovation, intellectual property, and commercialization.</p>
+                </div>
+            </div>
+            
+            <div class="trusted-marquee-container">
+                <div class="trusted-marquee-track">
+                    <!-- Original Set -->
+                    <div class="trusted-marquee-group">
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/cybher-evolve.png" alt="Cyber Evolve">
+                            <span class="trusted-tooltip">Cyber Evolve</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/cyto-clicks.png" alt="Cytoclick">
+                            <span class="trusted-tooltip">Cytoclick</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/deltic.png" alt="Deltic (Delta Autocorp)">
+                            <span class="trusted-tooltip">Deltic (Delta Autocorp)</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/fpv.png" alt="Inside FPV">
+                            <span class="trusted-tooltip">Inside FPV</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/gnd.png" alt="GND Solutions">
+                            <span class="trusted-tooltip">GND Solutions</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/graphic era.png" alt="Graphic Era Hill University">
+                            <span class="trusted-tooltip">Graphic Era Hill University</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/guru-nanak.png" alt="Guru Nanak">
+                            <span class="trusted-tooltip">Guru Nanak</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/idk.png" alt="Angoor AI">
+                            <span class="trusted-tooltip">Angoor AI</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/jis.png" alt="JIS University">
+                            <span class="trusted-tooltip">JIS University</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/lb.png" alt="Client Logo">
+                            <span class="trusted-tooltip">Client Logo</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/lgc.png" alt="LGC">
+                            <span class="trusted-tooltip">LGC</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/moda-monks.png" alt="Moda Monks">
+                            <span class="trusted-tooltip">Moda Monks</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/nit.png" alt="Narula Institute of Technology">
+                            <span class="trusted-tooltip">Narula Institute of Technology</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/rha.png" alt="RHA">
+                            <span class="trusted-tooltip">RHA</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/swaja.png" alt="Swaja Robotics">
+                            <span class="trusted-tooltip">Swaja Robotics</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/vmr.png" alt="View My Records">
+                            <span class="trusted-tooltip">View My Records</span>
+                        </div>
+                    </div>
+                    <!-- Duplicate Set for infinite seamless scrolling -->
+                    <div class="trusted-marquee-group" aria-hidden="true">
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/cybher-evolve.png" alt="Cyber Evolve">
+                            <span class="trusted-tooltip">Cyber Evolve</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/cyto-clicks.png" alt="Cytoclick">
+                            <span class="trusted-tooltip">Cytoclick</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/deltic.png" alt="Deltic (Delta Autocorp)">
+                            <span class="trusted-tooltip">Deltic (Delta Autocorp)</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/fpv.png" alt="Inside FPV">
+                            <span class="trusted-tooltip">Inside FPV</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/gnd.png" alt="GND Solutions">
+                            <span class="trusted-tooltip">GND Solutions</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/graphic era.png" alt="Graphic Era Hill University">
+                            <span class="trusted-tooltip">Graphic Era Hill University</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/guru-nanak.png" alt="Guru Nanak">
+                            <span class="trusted-tooltip">Guru Nanak</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/idk.png" alt="Angoor AI">
+                            <span class="trusted-tooltip">Angoor AI</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/jis.png" alt="JIS University">
+                            <span class="trusted-tooltip">JIS University</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/lb.png" alt="Client Logo">
+                            <span class="trusted-tooltip">Client Logo</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/lgc.png" alt="LGC">
+                            <span class="trusted-tooltip">LGC</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/moda-monks.png" alt="Moda Monks">
+                            <span class="trusted-tooltip">Moda Monks</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/nit.png" alt="Narula Institute of Technology">
+                            <span class="trusted-tooltip">Narula Institute of Technology</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/rha.png" alt="RHA">
+                            <span class="trusted-tooltip">RHA</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/swaja.png" alt="Swaja Robotics">
+                            <span class="trusted-tooltip">Swaja Robotics</span>
+                        </div>
+                        <div class="trusted-logo">
+                            <img src="assets/images/logo/vmr.png" alt="View My Records">
+                            <span class="trusted-tooltip">View My Records</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <!-- ========================================== -->
+        <!-- SECTION 9: CONTACT US                      -->
         <!-- ========================================== -->
         <section id="contact" class="contact-section">
             <div class="container contact-container">
                 <div class="contact-info">
                     <span class="section-subtitle">Contact Us</span>
                     <h2 class="section-title">Get in Touch</h2>
+                    <p class="contact-intro">Reach out to us for patent consulting, research commercialization, innovation strategy, technology validation, and intellectual property support.</p>
                     
                     <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon" aria-hidden="true">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            </div>
-                            <div class="contact-text">
-                                <h3 class="contact-heading">Our Office</h3>
-                                <address>Office no #103, Pindi Street,<br>Ludhiana, Punjab - 141001</address>
-                            </div>
-                        </div>
-                        
                         <div class="contact-item">
                             <div class="contact-icon" aria-hidden="true">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"/><path d="M2 4l10 8 10-8"/></svg>
@@ -375,11 +559,21 @@
                                 <p><a href="tel:+919877428600">(+91) 9877428600</a></p>
                             </div>
                         </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="contact-text">
+                                <h3 class="contact-heading">Our Office</h3>
+                                <address>Office no #103, Pindi Street,<br>Ludhiana, Punjab - 141001</address>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 
                 <div class="contact-form-wrapper">
-                    <h3 class="form-title">Request a Strategic Advisory Session</h3>
+                    <h3 class="form-title">Request a Consultation</h3>
                     <form action="#" method="POST" class="contact-form">
                         <div class="form-row">
                             <div class="form-group">
@@ -432,6 +626,7 @@
                         </div>
                         
                         <div class="form-group full-width checkbox-group">
+                            <p class="nda-helper">Need confidentiality before sharing details?</p>
                             <input type="checkbox" id="nda" name="nda">
                             <label for="nda">Send mutual NDA template prior to initial discussion.</label>
                         </div>
@@ -486,13 +681,6 @@
                         <a href="mailto:info@innoventorysolutions.com">info@innoventorysolutions.com</a><br>
                         <a href="tel:+919877428600">(+91) 9877428600</a>
                     </address>
-                    
-                    <h3 class="footer-heading" style="margin-top: 40px;">Business Hours</h3>
-                    <address class="footer-address">
-                        Monday – Friday:<br>9:00 AM – 8:00 PM<br><br>
-                        Saturday:<br>9:00 AM – 6:00 PM<br><br>
-                        Sunday:<br>Closed
-                    </address>
                 </div>
             </div>
             
@@ -509,33 +697,7 @@
         </div>
     </footer>
     
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const toggle = document.querySelector('.mobile-menu-toggle');
-            const nav = document.querySelector('.main-nav');
-            const cta = document.querySelector('.nav-cta');
-            const header = document.querySelector('.site-header');
-            
-            if(toggle && nav) {
-                toggle.addEventListener('click', () => {
-                    const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
-                    toggle.setAttribute('aria-expanded', !isExpanded);
-                    toggle.classList.toggle('is-active');
-                    nav.classList.toggle('is-active');
-                    if(cta) cta.classList.toggle('is-active');
-                });
-            }
-            
-            if (header) {
-                document.addEventListener('scroll', () => {
-                    if (window.scrollY > 10) {
-                        header.classList.add('is-scrolled');
-                    } else {
-                        header.classList.remove('is-scrolled');
-                    }
-                });
-            }
-        });
-    </script>
+    <!-- Main Script -->
+    <script src="assets/js/script.js"></script>
 </body>
 </html>
