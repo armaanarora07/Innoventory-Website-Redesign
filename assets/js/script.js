@@ -6,17 +6,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const nav = document.querySelector('.main-nav');
     const cta = document.querySelector('.nav-cta');
     const header = document.querySelector('.site-header');
-    
-    if(toggle && nav) {
+
+    if (toggle && nav) {
         toggle.addEventListener('click', () => {
             const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
             toggle.setAttribute('aria-expanded', !isExpanded);
             toggle.classList.toggle('is-active');
             nav.classList.toggle('is-active');
-            if(cta) cta.classList.toggle('is-active');
+            if (cta) cta.classList.toggle('is-active');
         });
     }
-    
+
     if (header) {
         document.addEventListener('scroll', () => {
             if (window.scrollY > 10) {
@@ -167,14 +167,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
     // TESTIMONIALS DATA ARCHITECTURE
     // ==========================================
-    
+
     // 1. Fetch
     async function fetchTestimonials() {
         if (window.location.protocol === 'file:') {
             console.warn('⚠️ DEVELOPER WARNING: Testimonials are blocked from rendering because you opened this site via the file:// protocol. Browsers block local file fetching (CORS). Please run a local HTTP server (e.g., VS Code Live Server, python -m http.server, or a PHP environment) to view the testimonials.');
             return [];
         }
-        
+
         try {
             const response = await fetch('assets/data/testimonials.json');
             if (!response.ok) throw new Error('Failed to fetch testimonials');
@@ -190,11 +190,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // 2. Prepare (Filtering, Sorting)
     function prepareTestimonials(data, filterFeatured = false) {
         let prepared = [...data];
-        
+
         if (filterFeatured) {
             prepared = prepared.filter(t => t.featured);
         }
-        
+
         // Sort by priority
         prepared.sort((a, b) => a.priority - b.priority);
         return prepared;
@@ -225,7 +225,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </article>
             </div>
         `).join('');
-        
+
         console.log('--- CAROUSEL DEBUG: renderTestimonials completed ---');
     }
 
@@ -245,14 +245,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const sQuote = document.getElementById('singleModalQuote');
         const sAuthor = document.getElementById('singleModalAuthor');
         const sTitle = document.getElementById('singleModalTitle');
-        
+
         if (singleModal) {
             document.querySelectorAll('.read-more-link').forEach(btn => {
                 btn.addEventListener('click', () => {
                     if (sQuote) sQuote.textContent = '"' + btn.getAttribute('data-quote') + '"';
                     if (sAuthor) sAuthor.textContent = btn.getAttribute('data-author');
                     if (sTitle) sTitle.textContent = btn.getAttribute('data-title');
-                    
+
                     singleModal.classList.add('is-open');
                     singleModal.setAttribute('aria-hidden', 'false');
                     openModal();
@@ -266,7 +266,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const allModal = document.getElementById('allTestimonialsModal');
         const accordionContainer = document.getElementById('testimonialsAccordion');
         const viewAllBtn = document.getElementById('viewAllTestimonialsBtn');
-        
+
         if (viewAllBtn && allModal && accordionContainer) {
             viewAllBtn.addEventListener('click', () => {
                 if (accordionContainer.children.length === 0) {
@@ -287,12 +287,12 @@ document.addEventListener('DOMContentLoaded', () => {
                             </div>
                         </div>
                     `).join('');
-                    
+
                     accordionContainer.querySelectorAll('.accordion-header').forEach(header => {
-                        header.addEventListener('click', function() {
+                        header.addEventListener('click', function () {
                             const currentItem = this.parentElement;
                             const isActive = currentItem.classList.contains('is-active');
-                            
+
                             accordionContainer.querySelectorAll('.accordion-item').forEach(item => {
                                 item.classList.remove('is-active');
                                 const body = item.querySelector('.accordion-body');
@@ -301,7 +301,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                 body.style.overflow = 'hidden';
                                 item.querySelector('.accordion-header').setAttribute('aria-expanded', 'false');
                             });
-                            
+
                             if (!isActive) {
                                 currentItem.classList.add('is-active');
                                 const body = currentItem.querySelector('.accordion-body');
@@ -336,7 +336,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
-    
+
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
             document.querySelectorAll('.modal-overlay.is-open').forEach(m => {
@@ -356,13 +356,13 @@ document.addEventListener('DOMContentLoaded', () => {
         carouselInitCount++;
         console.log(`\n--- CAROUSEL DEBUG: initCarousel start (Init Count: ${carouselInitCount}) ---`);
         console.log('Total Testimonials passed into carousel (dataCount):', dataCount);
-        
+
         const carousel = document.getElementById('testimonialsCarousel');
         const track = document.getElementById('testimonialsTrack');
         const carouselNav = document.getElementById('carouselNav');
         const prevBtn = document.querySelector('.carousel-prev');
         const nextBtn = document.querySelector('.carousel-next');
-        
+
         if (!carousel || !track || dataCount === 0) {
             console.log('--- CAROUSEL DEBUG: Aborting due to missing elements or no data ---');
             return;
@@ -376,7 +376,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         let itemsPerView = getItemsPerView();
         console.log('Visible card count (itemsPerView):', itemsPerView);
-        
+
         if (dataCount <= 1) {
             console.log('--- CAROUSEL DEBUG: Aborting, only 1 slide exists ---');
             return;
@@ -398,7 +398,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // 1. Clone nodes for infinite loop
         const slides = Array.from(track.children);
         console.log(`Generating ${itemsPerView * 2} clones (${itemsPerView} prepended, ${itemsPerView} appended)...`);
-        
+
         // Append clones to end (clone first N)
         for (let i = 0; i < itemsPerView; i++) {
             const clone = slides[i].cloneNode(true);
@@ -424,17 +424,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function updateCarousel(instant = false) {
             const cardWidth = 100 / itemsPerView;
-            
+
             if (instant) {
                 track.style.transition = 'none';
                 isTransitioning = false;
             } else {
                 track.style.transition = 'transform 1000ms cubic-bezier(0.22, 1, 0.36, 1)';
             }
-            
+
             const translateXValue = -(currentIndex * cardWidth);
             track.style.transform = `translateX(${translateXValue}%)`;
-            
+
             // Update center card focus + premium indicator
             updateCenterFocus(instant);
         }
@@ -443,7 +443,7 @@ document.addEventListener('DOMContentLoaded', () => {
         function updateCenterFocus(instant = false) {
             const allSlides = track.querySelectorAll('.carousel-slide');
             allSlides.forEach(slide => slide.classList.remove('is-center', 'is-side'));
-            
+
             if (itemsPerView === 3) {
                 const centerDomIndex = currentIndex + 1;
                 allSlides.forEach((slide, i) => {
@@ -484,9 +484,9 @@ document.addEventListener('DOMContentLoaded', () => {
         track.addEventListener('transitionend', (e) => {
             // Only respond to the track's own transform transition, not child transitions
             if (e.target !== track) return;
-            
+
             isTransitioning = false;
-            
+
             // The real slides occupy indices [itemsPerView … itemsPerView + dataCount - 1]
             // If we slid into appended clones, teleport back to the matching real slide.
             if (currentIndex >= itemsPerView + dataCount) {
@@ -597,7 +597,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 // or safely adjust itemsPerView if track structure allows.
                 // To keep it perfectly clean, we just update the width logic.
                 itemsPerView = newItemsPerView;
-                updateCarousel(true); 
+                updateCarousel(true);
             } else {
                 updateCarousel(true); // just snap into exact place
             }
@@ -608,18 +608,18 @@ document.addEventListener('DOMContentLoaded', () => {
     async function initTestimonials() {
         const rawData = await fetchTestimonials();
         console.log('Total testimonials loaded from JSON:', rawData.length);
-        
+
         if (rawData.length > 0) {
             // The user requested ALL testimonials in the carousel, not just featured
             const allData = prepareTestimonials(rawData, false);
             console.log('Total testimonials prepared for carousel:', allData.length);
-            
+
             // Fallback guarantees: If JS completely fails before this, the CSS fallback grid is shown.
             try {
                 renderTestimonials(allData);
                 setupTestimonialEvents();
                 renderAccordion(rawData); // using rawData for the view-all list just in case
-                
+
                 // Initialize the premium carousel enhancement
                 initCarousel(allData.length);
             } catch (error) {
@@ -627,12 +627,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
     }
-    
+
     // ==========================================
     // SCROLL REVEAL ANIMATIONS
     // ==========================================
     const revealElements = document.querySelectorAll('.reveal-on-scroll');
-    
+
     if (revealElements.length > 0) {
         const revealObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
@@ -646,7 +646,7 @@ document.addEventListener('DOMContentLoaded', () => {
             rootMargin: '0px 0px -10% 0px',
             threshold: 0.1
         });
-        
+
         revealElements.forEach(el => revealObserver.observe(el));
     }
 
@@ -661,7 +661,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const target = +counter.getAttribute('data-target');
             const prefix = counter.getAttribute('data-prefix') || '';
             const suffix = counter.getAttribute('data-suffix') || '';
-            
+
             // Validate target
             if (isNaN(target)) return;
 
@@ -704,6 +704,92 @@ document.addEventListener('DOMContentLoaded', () => {
         }, observerOptions);
 
         counters.forEach(counter => counterObserver.observe(counter));
+    }
+
+    // ==========================================
+    // NAVBAR ACTIVE STATE
+    // ==========================================
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    if (sections.length > 0 && navLinks.length > 0) {
+        let isProgrammaticScroll = false;
+        let scrollTimeout;
+
+        // 1. Click Interception
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                isProgrammaticScroll = true;
+
+                // Immediately update visual state
+                navLinks.forEach(nav => nav.classList.remove('is-active'));
+                link.classList.add('is-active');
+
+                // Close mobile nav if open
+                const navMenu = document.querySelector('.main-nav');
+                const navToggle = document.querySelector('.mobile-menu-toggle');
+                const navCta = document.querySelector('.nav-cta');
+
+                if (navMenu && navToggle && navMenu.classList.contains('is-active')) {
+                    navMenu.classList.remove('is-active');
+                    navToggle.classList.remove('is-active');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    if (navCta) navCta.classList.remove('is-active');
+                }
+            });
+        });
+
+        // 2. Scroll-Completion Debounce
+        window.addEventListener('scroll', () => {
+            if (!isProgrammaticScroll) return;
+
+            clearTimeout(scrollTimeout);
+            scrollTimeout = setTimeout(() => {
+                isProgrammaticScroll = false;
+            }, 100);
+        }, { passive: true });
+
+        // 3. Manual Interruption Handler
+        const cancelProgrammaticScroll = () => {
+            if (isProgrammaticScroll) {
+                isProgrammaticScroll = false;
+                clearTimeout(scrollTimeout);
+            }
+        };
+
+        // Listen for user-initiated events that indicate manual scrolling
+        ['wheel', 'touchstart', 'touchmove', 'keydown'].forEach(evt => {
+            window.addEventListener(evt, (e) => {
+                // If it's a keydown, only cancel if it's a scrolling key
+                if (evt === 'keydown') {
+                    const scrollKeys = ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '];
+                    if (!scrollKeys.includes(e.key)) return;
+                }
+                cancelProgrammaticScroll();
+            }, { passive: true });
+        });
+
+        // 4. Observer with Guard Clause
+        const navObserver = new IntersectionObserver((entries) => {
+            if (isProgrammaticScroll) return; // Guard clause
+
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('is-active');
+                        if (link.getAttribute('href') === `#${entry.target.id}`) {
+                            link.classList.add('is-active');
+                        }
+                    });
+                }
+            });
+        }, {
+            rootMargin: '-40% 0px -60% 0px'
+        });
+
+        sections.forEach(section => {
+            navObserver.observe(section);
+        });
     }
 
     // Kickoff
