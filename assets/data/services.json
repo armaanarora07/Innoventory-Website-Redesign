@@ -3,7 +3,7 @@
     "id": "innovation-consulting",
     "title": "Innovation Consulting",
     "iconPaths": "<path d=\"M9 18h6\"/><path d=\"M10 22h4\"/><path d=\"M12 2v1\"/><path d=\"M15.09 4.09l.71-.71\"/><path d=\"M19.91 4.09l-.71-.71\"/><path d=\"M22 12h-1\"/><path d=\"M2 12h1\"/><path d=\"M12 7a4.5 4.5 0 0 0-4.5 4.5c0 1.5 1 2.5 1.5 3.5h6c.5-1 1.5-2 1.5-3.5A4.5 4.5 0 0 0 12 7z\"/>",
-    "cardDescription": "Turn ideas into innovation opportunities through structured strategy, market validation and competitive positioning.",
+    "cardDescription": "Turn ideas into innovation opportunities through structured strategy, market validation, and competitive positioning.",
     "modalDescription": "Structured innovation advisory designed for organizations that need to move faster, think farther, and protect what they create.",
     "idealFor": ["Founders", "Innovation Cells", "Corporate Strategy Teams"],
     "servicesIncluded": [
@@ -19,7 +19,7 @@
     "id": "patent-consulting",
     "title": "Patent Consulting",
     "iconPaths": "<path d=\"M12 3v18\"/><path d=\"M3 7h18\"/><path d=\"M6 7l-3 7a3 3 0 0 0 6 0l-3-7\"/><path d=\"M18 7l-3 7a3 3 0 0 0 6 0l-3-7\"/><path d=\"M8 21h8\"/>",
-    "cardDescription": "Protect your innovations through patent searches, filing support, portfolio management and commercialization guidance.",
+    "cardDescription": "Protect your innovations through patent searches, filing support, portfolio management, and commercialization guidance.",
     "modalDescription": "End-to-end patent strategy that transforms your innovations into protected, monetizable intellectual assets.",
     "idealFor": ["Startups", "Inventors", "Product Teams"],
     "servicesIncluded": [
@@ -35,7 +35,7 @@
     "id": "research-consulting",
     "title": "Research Consulting",
     "iconPaths": "<path d=\"M6 18h8\"/><path d=\"M3 22h18\"/><path d=\"M14 22a7 7 0 1 0 0-14h-1\"/><path d=\"M9 14h2\"/><path d=\"M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z\"/><path d=\"M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3\"/>",
-    "cardDescription": "Strengthen research projects with expert guidance on literature reviews, research papers, innovation studies and validation frameworks.",
+    "cardDescription": "Strengthen research projects with expert guidance on literature reviews, research papers, innovation studies, and validation frameworks.",
     "modalDescription": "Research advisory built to accelerate scientific and technical programs—from hypothesis to validated outcome.",
     "idealFor": ["Researchers", "PhD Scholars", "Academic Institutions"],
     "servicesIncluded": [
@@ -51,7 +51,7 @@
     "id": "technical-consulting",
     "title": "Technical Consulting",
     "iconPaths": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z\"/>",
-    "cardDescription": "Transform concepts into practical solutions through technical design, system architecture and emerging technology expertise.",
+    "cardDescription": "Transform concepts into practical solutions through technical design, system architecture, and emerging technology expertise.",
     "modalDescription": "Specialized technical advisory that moves innovations from the drawing board to demonstrable, deployable reality.",
     "idealFor": ["Engineering Teams", "Product Developers", "Technology Startups"],
     "servicesIncluded": [
@@ -67,7 +67,7 @@
     "id": "industrial-training",
     "title": "Industrial Training & Mentorship",
     "iconPaths": "<path d=\"M22 10v6M2 10l10-5 10 5-10 5z\"/><path d=\"M6 12v5c0 2 2 3 6 3s6-1 6-3v-5\"/>",
-    "cardDescription": "Equip teams with practical skills in innovation, intellectual property, research methodologies and technology transfer.",
+    "cardDescription": "Equip teams with practical skills in innovation, intellectual property, research methodologies, and technology transfer.",
     "modalDescription": "Hands-on capability building programs that transform how teams think about, protect, and leverage innovation.",
     "idealFor": ["Universities", "Corporate Teams", "Early-Stage Innovators"],
     "servicesIncluded": [

@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
             return [];
         }
         try {
-            const response = await fetch('assets/data/services.json');
+            const response = await fetch('api/services.php');
             if (!response.ok) throw new Error('Failed to fetch services');
             return await response.json();
         } catch (error) {
@@ -176,7 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         try {
-            const response = await fetch('assets/data/testimonials.json');
+            const response = await fetch('api/testimonials.php');
             if (!response.ok) throw new Error('Failed to fetch testimonials');
             const data = await response.json();
             console.log('--- CAROUSEL DEBUG: fetchTestimonials completed successfully ---');
@@ -792,8 +792,85 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // Metrics Initialization
+    async function fetchMetricsAndUpdate() {
+        try {
+            const response = await fetch('api/metrics.php');
+            if (response.ok) {
+                const result = await response.json();
+                if (result.success && result.data) {
+                    const d = result.data;
+                    
+                    // Update Hero Counters
+                    if(document.getElementById('metric-uspto')) document.getElementById('metric-uspto').setAttribute('data-target', d.uspto);
+                    if(document.getElementById('metric-india-pto')) document.getElementById('metric-india-pto').setAttribute('data-target', d.india_pto);
+                    
+                    // Update Static Texts in Why Section
+                    if(document.getElementById('metric-uspto-text')) document.getElementById('metric-uspto-text').textContent = d.uspto;
+                    if(document.getElementById('metric-india-pto-text')) document.getElementById('metric-india-pto-text').textContent = d.india_pto;
+                    
+                    // Update Impact Counters & Texts
+                    if(document.getElementById('metric-patents')) document.getElementById('metric-patents').setAttribute('data-target', d.patents);
+                    if(document.getElementById('metric-projects')) document.getElementById('metric-projects').setAttribute('data-target', d.projects);
+                    if(document.getElementById('metric-universities')) document.getElementById('metric-universities').setAttribute('data-target', d.universities);
+                    if(document.getElementById('metric-startup-year')) document.getElementById('metric-startup-year').textContent = d.startup_year;
+                }
+            }
+        } catch (e) {
+            console.error('Failed to fetch metrics', e);
+        }
+        
+        // Initialize animation after data is injected
+        initCounters();
+    }
+
+    // Partnerships Initialization
+    async function fetchPartnerships() {
+        if (window.location.protocol === 'file:') {
+            console.warn('⚠️ Partnerships blocked: running via file:// protocol.');
+            return;
+        }
+        
+        try {
+            const response = await fetch('api/partnerships.php');
+            if (response.ok) {
+                const result = await response.json();
+                if (result.success && result.data && result.data.length > 0) {
+                    const track = document.getElementById('partnerships-track');
+                    if (!track) return;
+                    
+                    let itemsHtml = '';
+                    result.data.forEach(p => {
+                        const name = p.name.replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+                        const logoUrl = p.logo_url.replace(/"/g, "&quot;");
+                        
+                        itemsHtml += `
+                        <div class="trusted-logo">
+                            <img src="${logoUrl}" alt="${name}">
+                            <span class="trusted-tooltip">${name}</span>
+                        </div>`;
+                    });
+                    
+                    track.innerHTML = `
+                        <!-- Original Set -->
+                        <div class="trusted-marquee-group">
+                            ${itemsHtml}
+                        </div>
+                        <!-- Duplicate Set for infinite seamless scrolling -->
+                        <div class="trusted-marquee-group" aria-hidden="true">
+                            ${itemsHtml}
+                        </div>
+                    `;
+                }
+            }
+        } catch (e) {
+            console.error('Failed to fetch partnerships', e);
+        }
+    }
+
     // Kickoff
     initTestimonials();
-    initCounters();
+    fetchMetricsAndUpdate();
+    fetchPartnerships();
 });
 

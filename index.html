@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Innoventory Solutions | Premium Consulting</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/favicon.png">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -16,7 +18,13 @@
         <div class="container navbar-container">
             <div class="brand">
                 <a href="#home" class="logo">
-                    <img src="assets/images/innoventory-logo.png" alt="Innoventory Solutions Logo" class="logo-image">
+                    <div class="logo-lockup">
+                        <img src="assets/images/cropped-symbol.png" alt="Innoventory Symbol" class="logo-symbol">
+                        <div class="logo-wordmark">
+                            <span class="wordmark-top">INNOVENTORY</span>
+                            <span class="wordmark-bottom">S O L U T I O N S</span>
+                        </div>
+                    </div>
                 </a>
             </div>
             <button class="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -71,7 +79,7 @@
                                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                                 <polyline points="22 4 12 14.01 9 11.01"></polyline>
                             </svg>
-                            <span><strong class="hero-trust-metric counter" data-target="150"
+                            <span><strong id="metric-uspto" class="hero-trust-metric counter" data-target="150"
                                     data-suffix="+">0+</strong> USPTO Patent Engagements</span>
                         </div>
                         <div class="hero-trust-item">
@@ -80,7 +88,7 @@
                                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                                 <polyline points="22 4 12 14.01 9 11.01"></polyline>
                             </svg>
-                            <span><strong class="hero-trust-metric counter" data-target="40" data-suffix="+">0+</strong>
+                            <span><strong id="metric-india-pto" class="hero-trust-metric counter" data-target="40" data-suffix="+">0+</strong>
                                 India PTO Patent Engagements</span>
                         </div>
                         <div class="hero-trust-item">
@@ -285,7 +293,7 @@
                                 </svg>
                             </div>
                             <h3 class="why-card-title flagship-title">Global Patent Expertise</h3>
-                            <span class="why-card-metrics">150+ USPTO Engagements &bull; 40+ India PTO
+                            <span class="why-card-metrics"><span id="metric-uspto-text">150</span>+ USPTO Engagements &bull; <span id="metric-india-pto-text">40</span>+ India PTO
                                 Engagements</span>
                             <p class="why-card-desc">Extensive international filing and prosecution experience across
                                 major patent jurisdictions.</p>
@@ -380,20 +388,20 @@
 
                 <div class="impact-stats-grid">
                     <div class="stat-item">
-                        <span class="stat-number counter" data-target="250" data-suffix="+">0+</span>
+                        <span id="metric-patents" class="stat-number counter" data-target="250" data-suffix="+">0+</span>
                         <span class="stat-label">Patents</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number counter" data-target="120" data-suffix="+">0+</span>
+                        <span id="metric-projects" class="stat-number counter" data-target="120" data-suffix="+">0+</span>
                         <span class="stat-label">Projects</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number counter" data-target="45" data-suffix="+">0+</span>
+                        <span id="metric-universities" class="stat-number counter" data-target="45" data-suffix="+">0+</span>
                         <span class="stat-label">Universities</span>
                     </div>
                     <div class="stat-item">
                         <span class="stat-number stat-text">Recognized Startup</span>
-                        <span class="stat-label">Govt. of India (2021)</span>
+                        <span class="stat-label">Govt. of India (<span id="metric-startup-year">2021</span>)</span>
                     </div>
                 </div>
             </div>
@@ -499,141 +507,8 @@
             </div>
 
             <div class="trusted-marquee-container">
-                <div class="trusted-marquee-track">
-                    <!-- Original Set -->
-                    <div class="trusted-marquee-group">
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/cybher-evolve.png" alt="Cyber Evolve">
-                            <span class="trusted-tooltip">Cyber Evolve</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/cyto-clicks.png" alt="Cytoclick">
-                            <span class="trusted-tooltip">Cytoclick</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/deltic.png" alt="Deltic (Delta Autocorp)">
-                            <span class="trusted-tooltip">Deltic (Delta Autocorp)</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/fpv.png" alt="Inside FPV">
-                            <span class="trusted-tooltip">Inside FPV</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/gnd.png" alt="GND Solutions">
-                            <span class="trusted-tooltip">GND Solutions</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/graphic era.png" alt="Graphic Era Hill University">
-                            <span class="trusted-tooltip">Graphic Era Hill University</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/guru-nanak.png" alt="Guru Nanak">
-                            <span class="trusted-tooltip">Guru Nanak</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/idk.png" alt="Angoor AI">
-                            <span class="trusted-tooltip">Angoor AI</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/jis.png" alt="JIS University">
-                            <span class="trusted-tooltip">JIS University</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/lb.png" alt="HayBeat">
-                            <span class="trusted-tooltip">HayBeat</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/lgc.png" alt="LGC">
-                            <span class="trusted-tooltip">LGC</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/moda-monks.png" alt="Moda Monks">
-                            <span class="trusted-tooltip">Moda Monks</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/nit.png" alt="Narula Institute of Technology">
-                            <span class="trusted-tooltip">Narula Institute of Technology</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/rha.png" alt="RHA">
-                            <span class="trusted-tooltip">RHA</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/swaja.png" alt="Swaja Robotics">
-                            <span class="trusted-tooltip">Swaja Robotics</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/vmr.png" alt="View My Records">
-                            <span class="trusted-tooltip">View My Records</span>
-                        </div>
-                    </div>
-                    <!-- Duplicate Set for infinite seamless scrolling -->
-                    <div class="trusted-marquee-group" aria-hidden="true">
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/cybher-evolve.png" alt="Cyber Evolve">
-                            <span class="trusted-tooltip">Cyber Evolve</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/cyto-clicks.png" alt="Cytoclick">
-                            <span class="trusted-tooltip">Cytoclick</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/deltic.png" alt="Deltic (Delta Autocorp)">
-                            <span class="trusted-tooltip">Deltic (Delta Autocorp)</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/fpv.png" alt="Inside FPV">
-                            <span class="trusted-tooltip">Inside FPV</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/gnd.png" alt="GND Solutions">
-                            <span class="trusted-tooltip">GND Solutions</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/graphic era.png" alt="Graphic Era Hill University">
-                            <span class="trusted-tooltip">Graphic Era Hill University</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/guru-nanak.png" alt="Guru Nanak">
-                            <span class="trusted-tooltip">Guru Nanak</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/idk.png" alt="Angoor AI">
-                            <span class="trusted-tooltip">Angoor AI</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/jis.png" alt="JIS University">
-                            <span class="trusted-tooltip">JIS University</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/lb.png" alt="HayBeat">
-                            <span class="trusted-tooltip">HayBeat</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/lgc.png" alt="LGC">
-                            <span class="trusted-tooltip">LGC</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/moda-monks.png" alt="Moda Monks">
-                            <span class="trusted-tooltip">Moda Monks</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/nit.png" alt="Narula Institute of Technology">
-                            <span class="trusted-tooltip">Narula Institute of Technology</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/rha.png" alt="RHA">
-                            <span class="trusted-tooltip">RHA</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/swaja.png" alt="Swaja Robotics">
-                            <span class="trusted-tooltip">Swaja Robotics</span>
-                        </div>
-                        <div class="trusted-logo">
-                            <img src="assets/images/logo/vmr.png" alt="View My Records">
-                            <span class="trusted-tooltip">View My Records</span>
-                        </div>
-                    </div>
+                <div class="trusted-marquee-track" id="partnerships-track">
+                    <!-- Logos dynamically injected by fetchPartnerships() in script.js -->
                 </div>
             </div>
         </section>
@@ -779,7 +654,15 @@
         <div class="container footer-container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="#home" class="footer-logo">Innoventory Solutions</a>
+                    <a href="#home" class="footer-logo">
+                        <div class="logo-lockup footer-lockup">
+                            <img src="assets/images/cropped-symbol.png" alt="Innoventory Symbol" class="logo-symbol">
+                            <div class="logo-wordmark">
+                                <span class="wordmark-top">INNOVENTORY</span>
+                                <span class="wordmark-bottom">S O L U T I O N S</span>
+                            </div>
+                        </div>
+                    </a>
                     <p class="footer-about">Innoventory Solutions is an independent Patent, Research and Technology
                         Consulting firm helping innovators, startups, universities and enterprises transform ideas into
                         protected and commercially viable intellectual assets.</p>
@@ -835,7 +718,7 @@
     </footer>
 
     <!-- Main Script -->
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js?v=3"></script>
 </body>
 
 </html>
